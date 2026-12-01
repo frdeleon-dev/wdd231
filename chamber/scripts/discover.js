@@ -2,7 +2,31 @@ import { places } from "../data/places.mjs";
 
 const container = document.querySelector("#discover");
 
+/* Modals */
+const pDialog = document.querySelector("#places");
+const dTitle = document.querySelector("#d-title");
+const dAddress = document.querySelector("#d-address");
+const dDetails = document.querySelector("#d-details");
+const closeButton = document.querySelector("#close-d");
+
+/*
+<dialog id="places">
+  <h2 id="d-title"></h2>
+  <p id="d-address"></p>
+  <p id="d-details"></p>
+  <button id="close-d" type="button">Close</button>
+</dialog>
+*/
+
+if (closeButton && pDialog) {
+  closeButton.addEventListener("click", () => {
+    pDialog.close();
+  });
+}
+
 function displayPlaces(placeList) {
+  if (!container) return;
+
   placeList.forEach((place) => {
     const card = document.createElement("article");
     card.classList.add("discover-card");
@@ -29,8 +53,12 @@ function displayPlaces(placeList) {
     button.type = "button";
     button.textContent = "Learn more";
     button.addEventListener("click", () => {
-      // Aquí puedes abrir un modal o mostrar más detalles del lugar
-      console.log(`Selected: ${place.name}`);
+      if (!pDialog || !dTitle || !dAddress || !dDetails) return;
+
+      dTitle.textContent = place.name;
+      dAddress.textContent = place.address;
+      dDetails.textContent = place.details;
+      pDialog.showModal();
     });
 
     card.append(title, figure, address, description, button);
