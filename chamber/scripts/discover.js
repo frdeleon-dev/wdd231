@@ -39,3 +39,37 @@ function displayPlaces(placeList) {
 }
 
 displayPlaces(places);
+
+
+
+/* Time consts */
+const message = document.querySelector("#visit");
+const intStore = "lastVisit";
+const millisecondsPerDay = 1000 * 60 * 60 * 24;
+
+function visitMessage() {
+  if (!message) return;
+
+  const now = Date.now();
+  const lastVisitFirst = localStorage.getItem(intStore);
+
+  if (!lastVisitFirst) {
+    message.textContent =
+      "Welcome! Let us know if you have any questions.";
+  } else {
+    const lastVisit = Number(lastVisitFirst);
+    const daysElapsed = Math.floor((now - lastVisit) / millisecondsPerDay);
+
+    if (daysElapsed < 1) {
+      message.textContent = "Back so soon! Awesome!";
+    } else if (daysElapsed === 1) {
+      message.textContent = "You last visited 1 day ago.";
+    } else {
+      message.textContent = `You last visited ${daysElapsed} days ago.`;
+    }
+  }
+
+  localStorage.setItem(intStore, String(now));
+}
+
+visitMessage();
