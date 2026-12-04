@@ -1,0 +1,21 @@
+
+@media (min-width: 641px) and (max-width: 1024px) {
+    #discover {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+            "place1 place2"
+            "place3 place4"
+            "place5 place6"
+            "place7 place8";
+        align-items: start;
+    }
+
+    .discover-card figure {
+        transition: transform 0.3s ease, filter 0.3s ease;
+    }
+
+    .discover-card figure:hover {
+        transform: scale(1.03);
+        filter: brightness(1.05);
+    }
+}

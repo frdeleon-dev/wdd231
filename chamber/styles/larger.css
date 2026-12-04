@@ -1,4 +1,5 @@
-@media screen and (min-width: 768px) {
+/*@media screen and (min-width: 768px)*/
+@media screen and (min-width: 1025px) {
 
     #menu {
         display: none;
@@ -111,48 +112,49 @@
 
         overflow-wrap: anywhere;
     }
-        footer {
-            background-color: var(--primary-color);
-            color: var(--white);
-            padding: 1.5rem 2rem;
-        }
-    
-        .footer-content {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-    
-        .footer-column {
-            display: flex;
-            flex-direction: column;
-            gap: 0.3rem;
-        }
-    
-        .footer-column p {
-            margin: 0;
-        }
-    
-        .social-links {
-            flex-direction: row;
-            gap: 1.5rem;
-        }
-    
-        .social-links img {
-            width: 3rem;
-            height: 3rem;
-            transition: transform 0.3s ease;
-        }
-    
-        .social-links img:hover {
-            transform: scale(1.1);
-        }
 
-/* Home */
+    footer {
+        background-color: var(--primary-color);
+        color: var(--white);
+        padding: 1.5rem 2rem;
+    }
 
-@media screen and (min-width: 768px) {
+    .footer-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .footer-column {
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+    }
+
+    .footer-column p {
+        margin: 0;
+    }
+
+    .social-links {
+        flex-direction: row;
+        gap: 1.5rem;
+    }
+
+    .social-links img {
+        width: 3rem;
+        height: 3rem;
+        transition: transform 0.3s ease;
+    }
+
+    .social-links img:hover {
+        transform: scale(1.1);
+    }
+
+    /* Home */
+
+
 
     /* HERO */
 
@@ -186,6 +188,7 @@
     .weather-container {
         grid-template-columns: repeat(3, 1fr);
     }
+
     /*
     .weather-current{
    
@@ -202,7 +205,8 @@
         gap: 1rem;
         justify-content: space-between;
     }
-    .weather-forecast > div {
+
+    .weather-forecast>div {
         /*background-color: #999;*/
         flex: 1;
         text-align: center;
@@ -223,7 +227,7 @@
     .business-card:hover {
         transform: translateY(-5px);
     }
-    
+
     /* Join page test no finish yet */
 
     .join-layout {
@@ -251,13 +255,14 @@
         transform: translateY(-4px);
         box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
     }
-    /* Thank you page - test */
+
+    /* Thank you page*/
 
     .application-summary {
         padding: 2rem;
     }
 
-    .summary-list > div {
+    .summary-list>div {
         flex-direction: row;
         justify-content: space-between;
         align-items: baseline;
@@ -273,6 +278,61 @@
         text-align: right;
     }
 
-}
+    #discover {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "place1 place2"
+            "place3 place4"
+            "place5 place6"
+            "place7 place8";
+        align-items: start;
+    }
+
+    .discover-card {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "photo heading"
+            "photo location"
+            "photo button"
+            "information information";
+        gap: 0.75rem;
+        background-color: var(--white);
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 1rem;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+    }
+
+    .discover-card figure {
+        grid-area: photo;
+        margin: 0;
+        transition: transform 0.3s ease, filter 0.3s ease;
+    }
+
+    .discover-card figure:hover {
+        transform: scale(1.03);
+        filter: brightness(1.05);
+    }
+
+    .discover-card h2 {
+        grid-area: heading;
+        margin: 0;
+    }
+
+    .discover-card address {
+        grid-area: location;
+        font-style: normal;
+    }
+
+    .discover-card p {
+        grid-area: information;
+        margin: 0;
+    }
+
+    .discover-card button {
+        grid-area: button;
+        justify-self: start;
+    }
 
 }
