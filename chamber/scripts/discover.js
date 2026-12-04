@@ -40,7 +40,7 @@ function displayPlaces(placeList) {
     img.alt = place.alt;
     img.width = 300;
     img.height = 200;
-    img.loading = "high";
+    //img.loading = "high";
     figure.appendChild(img);
 
     const address = document.createElement("address");
