@@ -1,4 +1,3 @@
-/*@media screen and (min-width: 768px)*/
 @media screen and (min-width: 1025px) {
 
     #menu {
@@ -152,12 +151,6 @@
         transform: scale(1.1);
     }
 
-    /* Home */
-
-
-
-    /* HERO */
-
     .hero img {
         height: 400px;
         object-fit: cover;
@@ -177,13 +170,9 @@
         text-align: left;
     }
 
-    /* EVENTS */
-
     .events-container {
         grid-template-columns: repeat(2, 1fr);
     }
-
-    /* WEATHER */
 
     .weather-container {
         grid-template-columns: repeat(3, 1fr);
@@ -214,8 +203,6 @@
         /*border-radius: 8px;*/
     }
 
-    /* BUSINESS SPOTLIGHT */
-
     .business-container {
         grid-template-columns: repeat(3, 1fr);
     }
@@ -227,8 +214,6 @@
     .business-card:hover {
         transform: translateY(-5px);
     }
-
-    /* Join page test no finish yet */
 
     .join-layout {
         display: grid;
@@ -255,8 +240,6 @@
         transform: translateY(-4px);
         box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
     }
-
-    /* Thank you page*/
 
     .application-summary {
         padding: 2rem;
