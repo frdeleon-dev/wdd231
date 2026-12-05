@@ -259,8 +259,6 @@ footer {
 }
 
 
-/* Home page */
-
 .hero {
     position: relative;
     margin-bottom: 2rem;
@@ -306,8 +304,6 @@ picture img {
 }
 
 
-/* CURRENT EVENTS */
-
 .events-container {
     display: grid;
     grid-template-columns: 1fr;
@@ -327,8 +323,6 @@ picture img {
     margin-top: 0;
 }
 
-
-/* WEATHER */
 
 .weather-container {
     display: grid;
@@ -373,8 +367,6 @@ picture img {
     padding: 0.5rem;
 }
 
-
-/* BUSINESS SPOTLIGHT */
 .business-spotlight,
 .weather,
 .events {
@@ -426,8 +418,6 @@ picture img {
     color: #805b00;
 }
 
-/* Join page- test*/
-
 .join-layout {
     display: flex;
     flex-direction: column;
@@ -451,7 +441,6 @@ picture img {
     font-size: 1.4rem;
 }
 
-/* Form test */
 .chamber-form {
     display: flex;
     flex-direction: column;
@@ -493,7 +482,6 @@ picture img {
     background-color: var(--white);
 }
 
-/* indicator */
 .chamber-form input:not(:placeholder-shown):valid,
 .chamber-form select:valid {
     border-color: #2f855a;
@@ -525,8 +513,6 @@ picture img {
     outline-offset: 2px;
 }
 
-/* member Cards and animation -test no finish yet*/
-
 @keyframes cardEntrance {
     0% {
         opacity: 0;
@@ -557,7 +543,7 @@ picture img {
     animation: cardEntrance 0.6s ease-out forwards;
 }
 
-/* smoth transition first*/
+
 .membership-card:nth-child(1) {
     animation-delay: 0.1s;
     border-left-color: #4a5568;
@@ -605,7 +591,7 @@ picture img {
     outline-offset: 2px;
 }
 
-/* motion- not usre if this will be here yet */
+
 @media (prefers-reduced-motion: reduce) {
     .membership-card {
         opacity: 1;
@@ -620,8 +606,6 @@ picture img {
         transition: none;
     }
 }
-
-/*  Modal test not finish yet */
 
 .membership-modal {
     width: min(90vw, 480px);
@@ -669,8 +653,6 @@ picture img {
     background-color: var(--secondary-color);
     color: var(--primary-color);
 }
-
-/* Thank you page- test */
 
 .thankyou-container {
     max-width: 800px;
@@ -730,7 +712,7 @@ picture img {
     margin-top: 1.5rem;
 }
 
-/* Discover page*/
+
 #visit {
     background-color: var(--white);
     border-left: 5px solid var(--secondary-color);
@@ -871,7 +853,6 @@ picture img {
     color: var(--text-color);
 }
 
-/* Modal */
 #places {
     width: min(90vw, 480px);
     padding: 1.5rem;
