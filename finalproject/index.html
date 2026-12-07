@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Guatemala's volcanoes and trails, browse featured trips and popular routes, and plan your next highland adventure.">
+  <meta name="author" content="Francisco De Leon">
+  <title>Home | Guatemala Trails and Volcanoes Guide</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/large.css">
+
+  <script type="module" src="scripts/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo" aria-current="page">
+        <span class="logo-text">Logo</span>
+      </a>
+
+      <button
+        type="button"
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="hamburger-lines" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+          <li><a href="directory.html" class="nav-link">Trails &amp; Volcanoes</a></li>
+          <li><a href="planning.html" class="nav-link">Trip Planning</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="home-main">
+    <!-- 1. Hero Section -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="hero-overlay">
+        <h1 id="hero-title">Explore Guatemala's Volcanoes and Trails</h1>
+        <p class="hero-subtitle">Guided trail overviews, elevation insights, and trip planning across Guatemala.</p>
+        <a href="directory.html" class="btn hero-btn">Explore</a>
+      </div>
+    </section>
+
+    <!-- 2. Split Block: Feature Card/Summary (Left) + Trips List (Right on Desktop) -->
+    <section class="overview-trips-section" aria-label="Overview and Trips">
+      <div class="overview-trips-grid">
+        <article class="feature-highlight" id="feature-highlight">
+          <div class="feature-media">
+            <img src="images/hero-volcano.jpg" alt="Guatemalan volcano landscape and highland trail" width="600" height="360">
+          </div>
+          <div class="feature-body">
+            <h2>Volcanic Trails &amp; Day Treks</h2>
+            <p id="feature-description">
+              Discover accessible hikes near Antigua and Guatemala City alongside multi-day summit routes with clear distance, elevation, and safety notes.
+            </p>
+            <a href="directory.html" class="btn feature-btn" id="feature-more-btn">More</a>
+          </div>
+        </article>
+
+        <aside class="trips-panel" aria-labelledby="trips-heading">
+          <h2 id="trips-heading" class="trips-heading">Trips</h2>
+          <div id="trips-list" class="trips-list" aria-live="polite">
+            <!-- Populated dynamically via ES Module + JSON/API + template literals -->
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3. Popular Trails & Volcanoes (4 Cards Row on Desktop) -->
+    <section class="popular-section" aria-labelledby="popular-heading">
+      <div class="section-header">
+        <h2 id="popular-heading" class="popular-title">Popular Trails &amp; Volcanoes</h2>
+      </div>
+
+      <div id="popular-trails-grid" class="popular-grid" aria-live="polite">
+        <!-- 4 dynamic cards rendered via JavaScript array methods + template literals -->
+      </div>
+    </section>
+
+    <!-- 4. Plan Your Next Adventure Banner -->
+    <section class="adventure-banner" aria-labelledby="adventure-heading">
+      <div class="adventure-banner-inner">
+        <div class="adventure-badge" aria-hidden="true"></div>
+        <div class="adventure-copy">
+          <h2 id="adventure-heading">Plan Your Next Adventure</h2>
+        </div>
+        <div class="adventure-action">
+          <a href="planning.html" class="btn adventure-btn">Start Planning</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Dialog for Route / Trip Details -->
+  <dialog id="trail-modal" class="trail-modal" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2 id="modal-title">Trail Details</h2>
+        <button type="button" id="close-modal" class="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="modal-content" class="modal-content">
+        <!-- Dynamic details injected here -->
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 5. Footer: Logo (Left) + Social Media (Right on Desktop) -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo">Logo</a>
+        <p class="footer-meta">&copy; <span id="current-year">2026</span> Guatemala Trails and Volcanoes Guide | <a href="siteplan.html">Site Plan</a></p>
+      </div>
+
+      <div class="social-media" aria-label="Social Media">
+        <h2 class="social-heading">Social Media</h2>
+        <ul class="social-list">
+          <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a></li>
+          <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a></li>
+          <li><a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
