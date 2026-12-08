@@ -4,30 +4,18 @@ export function renderTripsList(routes, container) {
     return;
   }
 
-  if (!Array.isArray(routes) || routes.length === 0) {
-    container.innerHTML = '<p class="empty-state">Trips information is temporarily unavailable.</p>';
-    return;
-  }
+  const trips = routes.slice(0, 5);
 
-  const tripCandidates = routes
-    .filter((route) => route.featured || route.difficulty === 'Intermediate' || route.difficulty === 'Challenging')
-    .slice(0, 5);
-
-  const tripsMarkup = tripCandidates
+  container.innerHTML = trips
     .map(
       (route) => `
         <article class="trip-item" data-route-id="${route.id}">
-          <div class="trip-item-header">
-            <h3 class="trip-name">${route.name}</h3>
-            <span class="trip-difficulty">${route.difficulty}</span>
-          </div>
-          <p class="trip-meta">${route.region} &bull; ${route.elevationMeters} m &bull; ${route.estimatedTime}</p>
+          <h3>${route.name}</h3>
+          <p>${route.region} &bull; ${route.difficulty} &bull; ${route.estimatedTime}</p>
         </article>
       `
     )
     .join('');
-
-  container.innerHTML = tripsMarkup;
 }
 
 export function renderPopularTrails(routes, container) {
@@ -35,39 +23,25 @@ export function renderPopularTrails(routes, container) {
     return;
   }
 
-  if (!Array.isArray(routes) || routes.length === 0) {
-    container.innerHTML = '<p class="empty-state">Popular trails are temporarily unavailable.</p>';
-    return;
-  }
+  const popularFour = routes.filter((route) => route.featured).slice(0, 4);
 
-  const featuredRoutes = routes.filter((route) => route.featured);
-  const remainingRoutes = routes.filter((route) => !route.featured);
-  const popularFour = [...featuredRoutes, ...remainingRoutes].slice(0, 4);
-
-  const cardsMarkup = popularFour
+  container.innerHTML = popularFour
     .map(
       (route) => `
         <article class="popular-card" data-route-id="${route.id}">
           <img
             src="${route.image}"
-            alt="${route.name} trail and volcanic landscape in ${route.region}"
-            class="popular-card-img"
+            alt="${route.name} in ${route.region}"
             width="400"
             height="240"
             loading="lazy"
           >
-          <div class="popular-card-body">
-            <h3 class="popular-card-title">${route.name}</h3>
-            <p class="popular-card-meta"><strong>Elevation:</strong> ${route.elevationMeters} m</p>
-            <p class="popular-card-meta"><strong>Difficulty:</strong> ${route.difficulty}</p>
-            <p class="popular-card-meta"><strong>Region:</strong> ${route.region}</p>
-            <p class="popular-card-meta"><strong>Duration:</strong> ${route.estimatedTime}</p>
-            <p class="popular-card-summary">${route.summary}</p>
-          </div>
+          <h3>${route.name}</h3>
+          <p><strong>Elevation:</strong> ${route.elevationMeters} m</p>
+          <p><strong>Difficulty:</strong> ${route.difficulty}</p>
+          <p><strong>Time:</strong> ${route.estimatedTime}</p>
         </article>
       `
     )
     .join('');
-
-  container.innerHTML = cardsMarkup;
 }
