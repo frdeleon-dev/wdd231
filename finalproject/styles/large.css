@@ -1,0 +1,130 @@
+/* styles/large.css — Desktop & tablet layout (768px+) */
+
+@media (min-width: 768px) {
+  /* Header & Horizontal Navigation */
+  .menu-b {
+    display: none;
+  }
+
+  .primary-nav,
+  .primary-nav.open {
+    display: block;
+    width: auto;
+  }
+
+  .nav-list {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0;
+  }
+
+  .nav-link {
+    padding: 0.5rem 0.85rem;
+    border-left: none;
+    border-bottom: 3px solid transparent;
+  }
+
+  .nav-link:hover,
+  .nav-link:focus-visible,
+  .nav-link.active {
+    border-left-color: transparent;
+    border-bottom-color: var(--color-accent-ochre);
+  }
+
+  /* Main Container Spacing */
+  .home-main,
+  .directory-main,
+  .planning-main,
+  .confirmation-main {
+    padding: 1.5rem;
+    gap: 2.25rem;
+  }
+
+  /* 1. Hero Section with Image + Call to Action Overlaid */
+  .hero-section {
+    min-height: 360px;
+  }
+
+  .hero-overlay {
+    max-width: 620px;
+    padding: 2rem;
+    margin-left: 1.5rem;
+    border-radius: var(--radius-md);
+    background: linear-gradient(
+      135deg,
+      rgba(34, 38, 33, 0.88) 0%,
+      rgba(34, 38, 33, 0.72) 100%
+    );
+  }
+
+  .hero-overlay h1 {
+    font-size: 2.15rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.05rem;
+  }
+
+  /* 2. Split Block (Feature Left + Trips Right) */
+  .overview-trips-grid {
+    grid-template-columns: 1.35fr 1fr;
+    align-items: start;
+    gap: 1.75rem;
+  }
+
+  /* 3. Popular Trails & Volcanoes (4 Cards in a Row) */
+  .popular-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.15rem;
+  }
+
+  /* Directory & Planning Grids */
+  .directory-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+  }
+
+  .gear-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+
+  .filter-group {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .filter-group select,
+  .filter-group button {
+    width: auto;
+  }
+
+  /* 4. Plan Your Next Adventure Banner */
+  .adventure-banner-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .adventure-copy {
+    flex: 1;
+  }
+
+  /* 5. Footer (Logo & Meta Left + Social Media Right) */
+  .footer-container {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 1.5rem;
+  }
+
+  .footer-social {
+    text-align: right;
+  }
+
+  .social-list {
+    justify-content: flex-end;
+  }
+}
