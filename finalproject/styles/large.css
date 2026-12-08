@@ -127,4 +127,21 @@
   .social-list {
     justify-content: flex-end;
   }
+  /* Trip Planning Asymmetric Layout (Form Left with More Weight, Gear Right) */
+  .planning-layout {
+    grid-template-columns: 1.65fr 1fr;
+    gap: 1.75rem;
+  }
+
+  .form-panel {
+    padding: 1.75rem;
+  }
+
+  .gear-panel {
+    padding: 1.25rem;
+  }
+
+  .gear-list-stack {
+    grid-template-columns: 1fr;
+  }
 }
