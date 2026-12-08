@@ -1,0 +1,167 @@
+[
+  {
+    "id": "pacaya-volcano",
+    "name": "Pacaya Volcano",
+    "region": "Guatemala & Escuintla",
+    "elevationMeters": 2552,
+    "difficulty": "Beginner",
+    "estimatedTime": "4-5 hours",
+    "featured": true,
+    "summary": "Active volcanic hike south of Guatemala City featuring volcanic ash slopes, craters, and views of nearby peaks.",
+    "image": "images/pacaya.jpg"
+  },
+  {
+    "id": "acatenango-volcano",
+    "name": "Acatenango Volcano",
+    "region": "Antigua & Sacatepequez",
+    "elevationMeters": 3976,
+    "difficulty": "Challenging",
+    "estimatedTime": "1.5-2 days",
+    "featured": true,
+    "summary": "High-altitude trek near Antigua known for overnight summit camps, cold temperatures, and views toward Fuego.",
+    "image": "images/acatenango.jpg"
+  },
+  {
+    "id": "san-pedro-volcano",
+    "name": "San Pedro Volcano",
+    "region": "Lake Atitlan & Solola",
+    "elevationMeters": 3020,
+    "difficulty": "Intermediate",
+    "estimatedTime": "6-7 hours",
+    "featured": true,
+    "summary": "Forest-covered cone rising beside Lake Atitlan with steady elevation gain and broad lake overlooks.",
+    "image": "images/san-pedro.jpg"
+  },
+  {
+    "id": "indian-nose",
+    "name": "Indian Nose (Nariz del Indio)",
+    "region": "Lake Atitlan & Solola",
+    "elevationMeters": 2300,
+    "difficulty": "Beginner",
+    "estimatedTime": "2.5-3.5 hours",
+    "featured": true,
+    "summary": "Short sunrise ridge hike near Lake Atitlan offering panoramic views across the basin and surrounding volcanoes.",
+    "image": "images/indian-nose.jpg"
+  },
+  {
+    "id": "agua-volcano",
+    "name": "Agua Volcano",
+    "region": "Antigua & Sacatepequez",
+    "elevationMeters": 3760,
+    "difficulty": "Challenging",
+    "estimatedTime": "7-9 hours",
+    "featured": false,
+    "summary": "Steep, sustained ascent rising directly above Antigua with dense cloud forest and summit crater views.",
+    "image": "images/agua-volcano.jpg"
+  },
+  {
+    "id": "tajumulco-volcano",
+    "name": "Tajumulco Volcano",
+    "region": "Western Highlands",
+    "elevationMeters": 4220,
+    "difficulty": "Challenging",
+    "estimatedTime": "8-10 hours",
+    "featured": false,
+    "summary": "Highest peak in Central America located in San Marcos, demanding strong conditioning and cold-weather layers.",
+    "image": "images/tajumulco.jpg"
+  },
+  {
+    "id": "toliman-volcano",
+    "name": "Toliman Volcano",
+    "region": "Lake Atitlan & Solola",
+    "elevationMeters": 3158,
+    "difficulty": "Intermediate",
+    "estimatedTime": "6-8 hours",
+    "featured": false,
+    "summary": "Twin-peaked volcano along Lake Atitlan reached by boat from Santiago Atitlan with shaded forest trails.",
+    "image": "images/toliman.jpg"
+  },
+  {
+    "id": "atitlan-volcano",
+    "name": "Atitlan Volcano",
+    "region": "Lake Atitlan & Solola",
+    "elevationMeters": 3537,
+    "difficulty": "Challenging",
+    "estimatedTime": "8-10 hours",
+    "featured": false,
+    "summary": "Rugged stratovolcano on the southern shore of Lake Atitlan suited for experienced and well-prepared hikers.",
+    "image": "images/atitlan-volcano.jpg"
+  },
+  {
+    "id": "santa-maria-volcano",
+    "name": "Santa Maria Volcano",
+    "region": "Western Highlands",
+    "elevationMeters": 3772,
+    "difficulty": "Challenging",
+    "estimatedTime": "7-9 hours",
+    "featured": false,
+    "summary": "Prominent peak overlooking Quetzaltenango with exposed ridge sections and sweeping highland vistas.",
+    "image": "images/santa-maria.jpg"
+  },
+  {
+    "id": "cerro-candelaria",
+    "name": "Cerro Candelaria",
+    "region": "Antigua & Sacatepequez",
+    "elevationMeters": 2150,
+    "difficulty": "Beginner",
+    "estimatedTime": "3-4 hours",
+    "featured": false,
+    "summary": "Accessible local trail near Antigua ideal for testing footwear, hydration, and moderate elevation gain.",
+    "image": "images/cerro-candelaria.jpg"
+  },
+  {
+    "id": "cerro-la-cruz",
+    "name": "Cerro de la Cruz Trail",
+    "region": "Antigua & Sacatepequez",
+    "elevationMeters": 1620,
+    "difficulty": "Beginner",
+    "estimatedTime": "1.5-2 hours",
+    "featured": false,
+    "summary": "Short, well-traveled walk just north of Antigua providing classic overlook views of the town and Agua Volcano.",
+    "image": "images/cerro-la-cruz.jpg"
+  },
+  {
+    "id": "rostros-maya",
+    "name": "Rostros Maya Sunrise Trail",
+    "region": "Lake Atitlan & Solola",
+    "elevationMeters": 2120,
+    "difficulty": "Beginner",
+    "estimatedTime": "2-3 hours",
+    "featured": false,
+    "summary": "Morning hike near San Juan La Laguna with early views over Lake Atitlan and nearby volcanic cones.",
+    "image": "images/rostros-maya.jpg"
+  },
+  {
+    "id": "siete-orejas",
+    "name": "Volcan Siete Orejas",
+    "region": "Western Highlands",
+    "elevationMeters": 3370,
+    "difficulty": "Intermediate",
+    "estimatedTime": "5-6 hours",
+    "featured": false,
+    "summary": "Highland crater rim hike near Quetzaltenango passing through cloud forest and volcanic ridges.",
+    "image": "images/siete-orejas.jpg"
+  },
+  {
+    "id": "chicabal-lagoon",
+    "name": "Volcan y Laguna Chicabal",
+    "region": "Western Highlands",
+    "elevationMeters": 2712,
+    "difficulty": "Intermediate",
+    "estimatedTime": "4-5 hours",
+    "featured": false,
+    "summary": "Mist-shrouded volcanic crater lake in the western highlands with forested trails and cool mountain air.",
+    "image": "images/chicabal.jpg"
+  },
+  {
+    "id": "ipala-volcano",
+    "name": "Ipala Volcano Crater Trail",
+    "region": "Guatemala & Escuintla",
+    "elevationMeters": 1650,
+    "difficulty": "Beginner",
+    "estimatedTime": "3-4 hours",
+    "featured": false,
+    "summary": "Accessible trail leading to a scenic crater lake in eastern Guatemala with gentle grades for day hikers.",
+    "image": "images/ipala.jpg"
+  }
+]
