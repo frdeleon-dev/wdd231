@@ -25,13 +25,13 @@
 
       <button
         type="button"
-        id="menu-toggle"
-        class="menu-toggle"
+        id="menu-b"
+        class="menu-b"
         aria-label="Toggle navigation menu"
         aria-expanded="false"
         aria-controls="primary-nav"
       >
-        <span class="hamburger-lines" aria-hidden="true"></span>
+        <span class="ham-lines" aria-hidden="true"></span>
       </button>
 
       <nav id="primary-nav" class="primary-nav" aria-label="Main Navigation">
@@ -45,8 +45,15 @@
   </header>
 
   <main id="main-content" class="home-main">
-    <!-- 1. Hero Section -->
+    <!-- 1. Hero Section with image and call to action overlaid -->
     <section class="hero-section" aria-labelledby="hero-title">
+      <img
+        src="images/hero-guatemala-volcanoes.jpg"
+        alt="Volcanic peaks and highland hiking trail in Guatemala at sunrise"
+        class="hero-image"
+        width="1200"
+        height="675"
+      >
       <div class="hero-overlay">
         <h1 id="hero-title">Explore Guatemala's Volcanoes and Trails</h1>
         <p class="hero-subtitle">Guided trail overviews, elevation insights, and trip planning across Guatemala.</p>
@@ -59,7 +66,13 @@
       <div class="overview-trips-grid">
         <article class="feature-highlight" id="feature-highlight">
           <div class="feature-media">
-            <img src="images/hero-volcano.jpg" alt="Guatemalan volcano landscape and highland trail" width="600" height="360">
+            <img
+              src="images/hero-volcano.jpg"
+              alt="Guatemalan volcano landscape and highland trail"
+              width="600"
+              height="360"
+              loading="lazy"
+            >
           </div>
           <div class="feature-body">
             <h2>Volcanic Trails &amp; Day Treks</h2>

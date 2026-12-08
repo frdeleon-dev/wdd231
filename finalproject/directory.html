@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse 15+ Guatemalan volcanoes and hiking trails with elevation, difficulty ratings, location, and estimated hiking time.">
+  <meta name="author" content="Francisco De Leon">
+  <title>Trails &amp; Volcanoes Directory | Guatemala Trails and Volcanoes Guide</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/large.css">
+
+  <script type="module" src="scripts/directory.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo">
+        <span class="logo-text">Logo</span>
+      </a>
+
+      <button
+        type="button"
+        id="menu-b"
+        class="menu-b"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="ham-lines" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="directory.html" class="nav-link active" aria-current="page">Trails &amp; Volcanoes</a></li>
+          <li><a href="planning.html" class="nav-link">Trip Planning</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="directory-main">
+    <section class="directory-hero" aria-labelledby="directory-title">
+      <h1 id="directory-title">Trails &amp; Volcanoes Directory</h1>
+      <p>Filter routes by difficulty level or region to compare elevation, hiking time, and terrain before your trip.</p>
+    </section>
+
+    <section class="filter-controls" aria-label="Filter and view controls">
+      <div class="filter-group">
+        <label for="difficulty-filter">Difficulty:</label>
+        <select id="difficulty-filter" name="difficulty">
+          <option value="all">All Levels</option>
+          <option value="Beginner">Beginner</option>
+          <option value="Intermediate">Intermediate</option>
+          <option value="Challenging">Challenging</option>
+        </select>
+
+        <label for="region-filter">Region:</label>
+        <select id="region-filter" name="region">
+          <option value="all">All Regions</option>
+          <option value="Antigua &amp; Sacatepequez">Antigua &amp; Sacatepequez</option>
+          <option value="Lake Atitlan &amp; Solola">Lake Atitlan &amp; Solola</option>
+          <option value="Guatemala &amp; Escuintla">Guatemala &amp; Escuintla</option>
+          <option value="Western Highlands">Western Highlands</option>
+        </select>
+
+        <button type="button" id="reset-filters" class="btn btn-secondary">Reset Filters</button>
+      </div>
+
+      <div id="results-summary" class="results-summary" aria-live="polite"></div>
+    </section>
+
+    <section class="directory-results" aria-label="Routes listing">
+      <div id="trails-directory-grid" class="directory-grid" aria-live="polite">
+        <!-- Dynamically populated with 15+ items via ES Module + fetch + template literals -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Dialog for Route Details -->
+  <dialog id="trail-modal" class="trail-modal" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2 id="modal-title">Trail Details</h2>
+        <button type="button" id="close-modal" class="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="modal-content" class="modal-content">
+        <!-- Dynamic details injected here -->
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Footer: Logo (Left) + Social Media (Right on Desktop) -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo">Logo</a>
+        <p class="footer-meta">&copy; <span id="current-year">2026</span> Guatemala Trails and Volcanoes Guide | <a href="siteplan.html">Site Plan</a></p>
+      </div>
+
+      <div class="social-media" aria-label="Social Media">
+        <h2 class="social-heading">Social Media</h2>
+        <ul class="social-list">
+          <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a></li>
+          <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a></li>
+          <li><a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
