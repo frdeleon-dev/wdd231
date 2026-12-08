@@ -1,0 +1,483 @@
+/* styles/base.css — Mobile-first styles (320px+) */
+
+:root {
+  --color-primary: #222621;      /* Volcanic Charcoal */
+  --color-secondary: #414E63;    /* Summit Slate Blue */
+  --color-accent-amber: #C47E1E; /* Autumn Amber */
+  --color-accent-ochre: #C69214; /* Ochre */
+  --color-nature: #5C6413;       /* Highland Olive Green */
+  --color-bg-page: #F7F5EF;      /* Warm Mist */
+  --color-bg-surface: #FFFFFF;   /* Crisp White */
+  --color-border: #D6D1C4;
+
+  --font-heading: "Montserrat", sans-serif;
+  --font-body: "Open Sans", sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --shadow-card: 0 2px 8px rgba(34, 38, 33, 0.08);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+/*
+html {
+  overflow-x: clip;
+}
+*/
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-primary);
+  background-color: var(--color-bg-page);
+  overflow-x: clip;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  color: var(--color-secondary);
+  line-height: 1.25;
+  margin-top: 0;
+}
+
+a {
+  color: var(--color-secondary);
+}
+
+/* Header & Mobile Navigation (#menu-b + .open) */
+.site-header {
+  background-color: var(--color-primary);
+  color: var(--color-bg-surface);
+  border-bottom: 3px solid var(--color-accent-amber);
+  position: relative;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.brand-logo {
+  color: var(--color-bg-surface);
+  text-decoration: none;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: 0.03em;
+}
+
+.menu-b {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  background-color: transparent;
+  color: var(--color-bg-surface);
+  border: 2px solid var(--color-accent-ochre);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.ham-lines {
+  position: relative;
+  width: 1.35rem;
+  height: 2px;
+  background-color: var(--color-bg-surface);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.ham-lines::before,
+.ham-lines::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 1.35rem;
+  height: 2px;
+  background-color: var(--color-bg-surface);
+  transition: transform 0.2s ease, top 0.2s ease;
+}
+
+.ham-lines::before {
+  top: -6px;
+}
+
+.ham-lines::after {
+  top: 6px;
+}
+
+.menu-b.open .ham-lines {
+  background-color: transparent;
+}
+
+.menu-b.open .ham-lines::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+
+.menu-b.open .ham-lines::after {
+  top: 0;
+  transform: rotate(-45deg);
+}
+
+.primary-nav {
+  display: none;
+  width: 100%;
+}
+
+.primary-nav.open {
+  display: block;
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.nav-link {
+  display: block;
+  padding: 0.65rem 0.85rem;
+  color: var(--color-bg-surface);
+  text-decoration: none;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: var(--radius-sm);
+  border-left: 3px solid transparent;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-left-color: var(--color-accent-ochre);
+}
+
+.nav-link.active {
+  color: var(--color-bg-surface);
+  background-color: rgba(198, 146, 20, 0.2);
+  border-left-color: var(--color-accent-ochre);
+}
+
+/* Main & Buttons */
+.home-main,
+.directory-main,
+.planning-main,
+.confirmation-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.25rem;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  text-align: center;
+  border-radius: var(--radius-sm);
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.btn-primary,
+.hero-btn,
+.adventure-btn {
+  background-color: var(--color-accent-ochre);
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.btn-primary:hover,
+.hero-btn:hover,
+.adventure-btn:hover,
+.btn-primary:focus-visible,
+.hero-btn:focus-visible,
+.adventure-btn:focus-visible {
+  background-color: var(--color-primary);
+  color: var(--color-bg-surface);
+}
+
+.btn-secondary,
+.feature-btn {
+  background-color: var(--color-secondary);
+  color: var(--color-bg-surface);
+}
+
+.btn-secondary:hover,
+.feature-btn:hover,
+.btn-secondary:focus-visible,
+.feature-btn:focus-visible {
+  background-color: var(--color-primary);
+}
+
+/* 1. Hero Section with Image + Call to Action Overlaid */
+.hero-section {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  min-height: 280px;
+  background-color: var(--color-primary);
+  display: grid;
+  align-items: center;
+}
+
+.hero-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.hero-overlay {
+  position: relative;
+  z-index: 1;
+  padding: 1.5rem 1.15rem;
+  background: linear-gradient(
+    to top,
+    rgba(34, 38, 33, 0.86) 0%,
+    rgba(34, 38, 33, 0.68) 100%
+  );
+  color: var(--color-bg-surface);
+}
+
+.hero-overlay h1 {
+  color: var(--color-bg-surface);
+  font-size: 1.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.hero-subtitle {
+  margin: 0 0 1rem;
+  font-size: 0.95rem;
+  color: var(--color-bg-page);
+}
+
+/* 2. Split Block (Feature Left + Trips Right on Larger Screens) */
+.overview-trips-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.feature-highlight,
+.trips-panel,
+.popular-section,
+.adventure-banner,
+.confirmation-card,
+.registration-section,
+.prep-guide,
+.filter-controls {
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  box-shadow: var(--shadow-card);
+}
+
+.feature-media img {
+  width: 100%;
+  border-radius: var(--radius-sm);
+  margin-bottom: 0.85rem;
+}
+
+.trips-heading {
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--color-accent-amber);
+  margin-bottom: 0.85rem;
+}
+
+.trips-list,
+.popular-grid,
+.directory-grid,
+.gear-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+/* 3. Popular Trails & Volcanoes */
+.popular-title {
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--color-nature);
+  margin-bottom: 1rem;
+}
+
+/* 4. Plan Your Next Adventure Banner */
+.adventure-banner-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.adventure-badge {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-nature);
+  border: 2px solid var(--color-accent-ochre);
+}
+
+.adventure-copy h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+/* Directory & Planning Controls */
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.filter-group select,
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--color-primary);
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-secondary);
+  border-radius: var(--radius-sm);
+}
+
+.trip-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-field label {
+  display: block;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-secondary);
+  margin-bottom: 0.35rem;
+}
+
+/* Modal Dialog */
+.trail-modal {
+  max-width: min(92vw, 540px);
+  width: 100%;
+  padding: 0;
+  border: 2px solid var(--color-secondary);
+  border-radius: var(--radius-md);
+  background-color: var(--color-bg-surface);
+  color: var(--color-primary);
+}
+
+.trail-modal::backdrop {
+  background-color: rgba(34, 38, 33, 0.65);
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.modal-close {
+  background: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-primary);
+  font-size: 1.35rem;
+  line-height: 1;
+  padding: 0.2rem 0.55rem;
+  cursor: pointer;
+}
+
+.modal-content {
+  padding: 1rem;
+}
+
+/* 5. Footer */
+.site-footer {
+  background-color: var(--color-primary);
+  color: var(--color-bg-surface);
+  border-top: 3px solid var(--color-accent-amber);
+  margin-top: 2rem;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.25rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.footer-logo {
+  color: var(--color-bg-surface);
+  text-decoration: none;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+.footer-meta {
+  margin: 0.4rem 0 0;
+  font-size: 0.88rem;
+  color: var(--color-bg-page);
+}
+
+.footer-meta a,
+.social-list a {
+  color: var(--color-bg-surface);
+}
+
+.social-heading {
+  color: var(--color-bg-surface);
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.social-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
