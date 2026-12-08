@@ -481,3 +481,51 @@ a {
   flex-wrap: wrap;
   gap: 0.85rem;
 }
+/* Trip Planning Layout — Mobile-first (320px+) */
+.planning-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.planning-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.form-panel,
+.gear-panel {
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-card);
+}
+
+.form-panel {
+  border-top: 4px solid var(--color-accent-amber);
+}
+
+.gear-panel {
+  background-color: var(--color-bg-page);
+  border-top: 4px solid var(--color-nature);
+}
+
+.gear-list-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.gear-list-stack .gear-card {
+  padding: 0.85rem 1rem;
+  background-color: var(--color-bg-surface);
+  border-top: none;
+  border-left: 3px solid var(--color-nature);
+  box-shadow: none;
+}
