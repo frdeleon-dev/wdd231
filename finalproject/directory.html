@@ -19,9 +19,12 @@
 <body>
   <header class="site-header">
     <div class="header-container">
-      <a href="index.html" class="brand-logo">
-        <span class="logo-text">Logo</span>
-      </a>
+      <div class="logo-container">
+        <a href="index.html" class="brand-logo" aria-current="page">
+          <img alt="Volcanoes and trail Logo" src="images/logo.png">
+          <span class="logo-text">Volcanoes & trails</span>
+        </a>
+      </div>
 
       <button
         type="button"
@@ -71,8 +74,6 @@
 
         <button type="button" id="reset-filters" class="btn btn-secondary">Reset Filters</button>
       </div>
-
-      <div id="results-summary" class="results-summary" aria-live="polite"></div>
     </section>
 
     <section class="directory-results" aria-label="Routes listing">

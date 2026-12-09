@@ -7,17 +7,13 @@ const grid = document.querySelector('#trails-directory-grid');
 const difficultySelect = document.querySelector('#difficulty-filter');
 const regionSelect = document.querySelector('#region-filter');
 const resetButton = document.querySelector('#reset-filters');
-const summaryText = document.querySelector('#results-summary');
+
 
 let allRoutes = [];
 
 function renderRoutes(routes) {
   if (!grid) {
     return;
-  }
-
-  if (summaryText) {
-    summaryText.textContent = `Showing ${routes.length} of ${allRoutes.length} routes`;
   }
 
   if (routes.length === 0) {

@@ -334,22 +334,33 @@ a {
 /* 4. Plan Your Next Adventure Banner */
 .adventure-banner-inner {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.85rem;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.25rem;
+  text-align: center;
 }
-
+.adventure-banner-inner img {
+  height: auto;
+  width: 6rem;
+  flex-shrink: 0;
+}
+/*
 .adventure-badge {
   width: 2.5rem;
   height: 2.5rem;
   border-radius: var(--radius-sm);
   background-color: var(--color-nature);
   border: 2px solid var(--color-accent-ochre);
+}*/
+.adventure-copy{
+  flex: 0 1 auto;
 }
-
 .adventure-copy h2 {
   margin: 0;
-  font-size: 1.25rem;
+  /*font-size: 1.25rem;*/
+  
 }
 
 /* Directory & Planning Controls */
@@ -528,4 +539,122 @@ a {
   border-top: none;
   border-left: 3px solid var(--color-nature);
   box-shadow: none;
+}
+/* Dedicated Directory Card Styling */
+.directory-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 1rem;
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.directory-card:hover,
+.directory-card:focus-visible {
+  border-color: var(--color-secondary);
+  box-shadow: 0 6px 16px rgba(34, 38, 33, 0.1);
+  transform: translateY(-2px);
+}
+
+.directory-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  margin-bottom: 0.35rem;
+}
+
+.directory-card h3 {
+  margin: 0.15rem 0 0.25rem;
+  font-size: 1.1rem;
+  line-height: 1.3;
+  color: var(--color-secondary);
+}
+
+.directory-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: var(--color-primary);
+}
+
+.directory-card p strong {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+/* Dedicated Popular Card Styling (Matches .directory-card) */
+.popular-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 1rem;
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.popular-card:hover,
+.popular-card:focus-visible {
+  border-color: var(--color-secondary);
+  box-shadow: 0 6px 16px rgba(34, 38, 33, 0.1);
+  transform: translateY(-2px);
+}
+
+.popular-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  margin-bottom: 0.35rem;
+}
+
+.popular-card h3 {
+  margin: 0.15rem 0 0.25rem;
+  font-size: 1.1rem;
+  line-height: 1.3;
+  color: var(--color-secondary);
+}
+
+.popular-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: var(--color-primary);
+}
+
+.popular-card p strong {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.logo-container img {
+  display: block;
+  flex-shrink: 0;
+}
+
+.logo-container a {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+.logo-container span {
+  padding-left: 0.5rem;
+}
+.directory-hero{
+  text-align: center;
+  
 }

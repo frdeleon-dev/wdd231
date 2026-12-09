@@ -8,7 +8,7 @@
     "estimatedTime": "4-5 hours",
     "featured": true,
     "summary": "Active volcanic hike south of Guatemala City featuring volcanic ash slopes, craters, and views of nearby peaks.",
-    "image": "images/pacaya.jpg"
+    "image": "images/pacaya.webp"
   },
   {
     "id": "acatenango-volcano",
@@ -19,7 +19,7 @@
     "estimatedTime": "1.5-2 days",
     "featured": true,
     "summary": "High-altitude trek near Antigua known for overnight summit camps, cold temperatures, and views toward Fuego.",
-    "image": "images/acatenango.jpg"
+    "image": "images/acatenango.webp"
   },
   {
     "id": "san-pedro-volcano",
@@ -30,7 +30,7 @@
     "estimatedTime": "6-7 hours",
     "featured": true,
     "summary": "Forest-covered cone rising beside Lake Atitlan with steady elevation gain and broad lake overlooks.",
-    "image": "images/san-pedro.jpg"
+    "image": "images/san-pedro.webp"
   },
   {
     "id": "indian-nose",
@@ -41,7 +41,7 @@
     "estimatedTime": "2.5-3.5 hours",
     "featured": true,
     "summary": "Short sunrise ridge hike near Lake Atitlan offering panoramic views across the basin and surrounding volcanoes.",
-    "image": "images/indian-nose.jpg"
+    "image": "images/indian-nose.webp"
   },
   {
     "id": "agua-volcano",
@@ -52,7 +52,7 @@
     "estimatedTime": "7-9 hours",
     "featured": false,
     "summary": "Steep, sustained ascent rising directly above Antigua with dense cloud forest and summit crater views.",
-    "image": "images/agua-volcano.jpg"
+    "image": "images/agua-volcano.webp"
   },
   {
     "id": "tajumulco-volcano",
@@ -63,7 +63,7 @@
     "estimatedTime": "8-10 hours",
     "featured": false,
     "summary": "Highest peak in Central America located in San Marcos, demanding strong conditioning and cold-weather layers.",
-    "image": "images/tajumulco.jpg"
+    "image": "images/tajumulco.webp"
   },
   {
     "id": "toliman-volcano",
@@ -74,7 +74,7 @@
     "estimatedTime": "6-8 hours",
     "featured": false,
     "summary": "Twin-peaked volcano along Lake Atitlan reached by boat from Santiago Atitlan with shaded forest trails.",
-    "image": "images/toliman.jpg"
+    "image": "images/toliman.webp"
   },
   {
     "id": "atitlan-volcano",
@@ -85,7 +85,7 @@
     "estimatedTime": "8-10 hours",
     "featured": false,
     "summary": "Rugged stratovolcano on the southern shore of Lake Atitlan suited for experienced and well-prepared hikers.",
-    "image": "images/atitlan-volcano.jpg"
+    "image": "images/atitlan-volcano.webp"
   },
   {
     "id": "santa-maria-volcano",
@@ -96,7 +96,7 @@
     "estimatedTime": "7-9 hours",
     "featured": false,
     "summary": "Prominent peak overlooking Quetzaltenango with exposed ridge sections and sweeping highland vistas.",
-    "image": "images/santa-maria.jpg"
+    "image": "images/santa-maria.webp"
   },
   {
     "id": "cerro-candelaria",
@@ -107,7 +107,7 @@
     "estimatedTime": "3-4 hours",
     "featured": false,
     "summary": "Accessible local trail near Antigua ideal for testing footwear, hydration, and moderate elevation gain.",
-    "image": "images/cerro-candelaria.jpg"
+    "image": "images/cerro-candelaria.webp"
   },
   {
     "id": "cerro-la-cruz",
@@ -118,7 +118,7 @@
     "estimatedTime": "1.5-2 hours",
     "featured": false,
     "summary": "Short, well-traveled walk just north of Antigua providing classic overlook views of the town and Agua Volcano.",
-    "image": "images/cerro-la-cruz.jpg"
+    "image": "images/cerro-la-cruz.webp"
   },
   {
     "id": "rostros-maya",
@@ -129,7 +129,7 @@
     "estimatedTime": "2-3 hours",
     "featured": false,
     "summary": "Morning hike near San Juan La Laguna with early views over Lake Atitlan and nearby volcanic cones.",
-    "image": "images/rostros-maya.jpg"
+    "image": "images/rostros-maya.webp"
   },
   {
     "id": "siete-orejas",
@@ -140,7 +140,7 @@
     "estimatedTime": "5-6 hours",
     "featured": false,
     "summary": "Highland crater rim hike near Quetzaltenango passing through cloud forest and volcanic ridges.",
-    "image": "images/siete-orejas.jpg"
+    "image": "images/siete-orejas.webp"
   },
   {
     "id": "chicabal-lagoon",
@@ -151,7 +151,7 @@
     "estimatedTime": "4-5 hours",
     "featured": false,
     "summary": "Mist-shrouded volcanic crater lake in the western highlands with forested trails and cool mountain air.",
-    "image": "images/chicabal.jpg"
+    "image": "images/chicabal.webp"
   },
   {
     "id": "ipala-volcano",
@@ -162,6 +162,6 @@
     "estimatedTime": "3-4 hours",
     "featured": false,
     "summary": "Accessible trail leading to a scenic crater lake in eastern Guatemala with gentle grades for day hikers.",
-    "image": "images/ipala.jpg"
+    "image": "images/ipala.webp"
   }
 ]

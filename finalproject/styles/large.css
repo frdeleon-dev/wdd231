@@ -1,6 +1,7 @@
 /* styles/large.css — Desktop & tablet layout (768px+) */
 
 @media (min-width: 768px) {
+
   /* Header & Horizontal Navigation */
   .menu-b {
     display: none;
@@ -51,11 +52,9 @@
     padding: 2rem;
     margin-left: 1.5rem;
     border-radius: var(--radius-md);
-    background: linear-gradient(
-      135deg,
-      rgba(34, 38, 33, 0.88) 0%,
-      rgba(34, 38, 33, 0.72) 100%
-    );
+    background: linear-gradient(135deg,
+        rgba(34, 38, 33, 0.88) 0%,
+        rgba(34, 38, 33, 0.72) 100%);
   }
 
   .hero-overlay h1 {
@@ -127,6 +126,7 @@
   .social-list {
     justify-content: flex-end;
   }
+
   /* Trip Planning Asymmetric Layout (Form Left with More Weight, Gear Right) */
   .planning-layout {
     grid-template-columns: 1.65fr 1fr;
@@ -143,5 +143,31 @@
 
   .gear-list-stack {
     grid-template-columns: 1fr;
+  }
+
+  .popular-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.15rem;
+  }
+
+  .popular-card {
+    height: 100%;
+  }
+
+  .trips-panel,
+  .feature-highlight {
+    height: 100%;
+  }
+
+  .adventure-banner-inner {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .adventure-copy {
+    flex: 0 1 auto;
   }
 }

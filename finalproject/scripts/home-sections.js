@@ -4,7 +4,7 @@ export function renderTripsList(routes, container) {
     return;
   }
 
-  const trips = routes.slice(0, 5);
+  const trips = routes.slice(0, 4);
 
   container.innerHTML = trips
     .map(
