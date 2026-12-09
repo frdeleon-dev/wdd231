@@ -72,10 +72,19 @@
     gap: 1.75rem;
   }
 
+  .trips-panel,
+  .feature-highlight {
+    height: 100%;
+  }
+
   /* 3. Popular Trails & Volcanoes (4 Cards in a Row) */
   .popular-grid {
     grid-template-columns: repeat(4, 1fr);
     gap: 1.15rem;
+  }
+
+  .popular-card {
+    height: 100%;
   }
 
   /* Directory & Planning Grids */
@@ -103,12 +112,14 @@
   /* 4. Plan Your Next Adventure Banner */
   .adventure-banner-inner {
     flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
     align-items: center;
-    justify-content: space-between;
+    gap: 1.5rem;
   }
 
   .adventure-copy {
-    flex: 1;
+    flex: 0 1 auto;
   }
 
   /* 5. Footer (Logo & Meta Left + Social Media Right) */
@@ -119,7 +130,8 @@
     padding: 1.5rem;
   }
 
-  .footer-social {
+  .footer-social,
+  .social-media {
     text-align: right;
   }
 
@@ -143,31 +155,5 @@
 
   .gear-list-stack {
     grid-template-columns: 1fr;
-  }
-
-  .popular-grid {
-    grid-template-columns: repeat(4, 1fr);
-    gap: 1.15rem;
-  }
-
-  .popular-card {
-    height: 100%;
-  }
-
-  .trips-panel,
-  .feature-highlight {
-    height: 100%;
-  }
-
-  .adventure-banner-inner {
-    flex-direction: row;
-    flex-wrap: nowrap;
-    justify-content: center;
-    align-items: center;
-    gap: 1.5rem;
-  }
-
-  .adventure-copy {
-    flex: 0 1 auto;
   }
 }

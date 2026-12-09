@@ -193,7 +193,7 @@ a {
   gap: 1.75rem;
 }
 
-.btn {
+.action-btn {
   display: inline-block;
   padding: 0.7rem 1.25rem;
   font-family: var(--font-heading);
@@ -206,7 +206,7 @@ a {
   cursor: pointer;
 }
 
-.btn-primary,
+.primary-action,
 .hero-btn,
 .adventure-btn {
   background-color: var(--color-accent-ochre);
@@ -214,25 +214,25 @@ a {
   border-color: var(--color-primary);
 }
 
-.btn-primary:hover,
+.primary-action:hover,
 .hero-btn:hover,
 .adventure-btn:hover,
-.btn-primary:focus-visible,
+.primary-action:focus-visible,
 .hero-btn:focus-visible,
 .adventure-btn:focus-visible {
   background-color: var(--color-primary);
   color: var(--color-bg-surface);
 }
 
-.btn-secondary,
+.secondary-action,
 .feature-btn {
   background-color: var(--color-secondary);
   color: var(--color-bg-surface);
 }
 
-.btn-secondary:hover,
+.secondary-action:hover,
 .feature-btn:hover,
-.btn-secondary:focus-visible,
+.secondary-action:focus-visible,
 .feature-btn:focus-visible {
   background-color: var(--color-primary);
 }
