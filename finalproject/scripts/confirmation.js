@@ -28,6 +28,7 @@ function renderSubmittedData() {
     if (value && value.trim() !== '') {
       hasData = true;
 
+      /*
       const dt = document.createElement('dt');
       dt.textContent = label;
 
@@ -35,7 +36,18 @@ function renderSubmittedData() {
       dd.textContent = value.trim();
 
       detailsContainer.appendChild(dt);
-      detailsContainer.appendChild(dd);
+      detailsContainer.appendChild(dd);*/
+      const itemRow = document.createElement('div');
+
+      const dt = document.createElement('dt');
+      dt.textContent = label;
+
+      const dd = document.createElement('dd');
+      dd.textContent = value.trim();
+
+      itemRow.appendChild(dt);
+      itemRow.appendChild(dd);
+      detailsContainer.appendChild(itemRow);
     }
   });
 

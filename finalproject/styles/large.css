@@ -156,4 +156,9 @@
   .gear-list-stack {
     grid-template-columns: 1fr;
   }
+  /* Confirmation Summary Grid */
+  .submitted-details {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.85rem;
+  }
 }
