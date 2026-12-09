@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Confirmation summary for your Guatemalan volcano and mountain trail hike inquiry.">
+  <meta name="author" content="Francisco De Leon">
+  <title>Inquiry Confirmation | Guatemala Trails and Volcanoes Guide</title>
+
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/large.css">
+
+  <script type="module" src="scripts/confirmation.js"></script>
+
+  <meta property="og:title" content="Guatemala Trails & Volcanoes Guide | Highland Treks">
+  <meta property="og:description" content="Explore Guatemala's volcanoes and mountain trails, check essential gear tips, and plan your next highland hike.">
+  <meta property="og:image" content="https://frdeleon-dev.github.io/wdd231/finalproject/images/hero-guatemala-volcanoes.jpg">
+  <meta property="og:url" content="https://frdeleon-dev.github.io/wdd231/finalproject/confirmation.html">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-container">
+      <div class="logo-container">
+        <a href="index.html" class="brand-logo">
+          <img src="images/logo.png" alt="">
+          <span class="logo-text">Volcanoes &amp; trails</span>
+        </a>
+      </div>
+
+      <button
+        type="button"
+        id="menu-b"
+        class="menu-b"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="ham-lines" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="directory.html" class="nav-link">Trails &amp; Volcanoes</a></li>
+          <li><a href="planning.html" class="nav-link">Trip Planning</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="confirmation-main">
+    <section class="confirmation-card" aria-labelledby="confirmation-title">
+      <h1 id="confirmation-title">Hike Inquiry Received</h1>
+      <p>Here is a summary of the trip details submitted from your registration form:</p>
+
+      <dl id="submitted-details" class="submitted-details" aria-live="polite">
+        <!-- Populated dynamically by scripts/confirmation.js -->
+      </dl>
+
+      <div class="confirmation-actions">
+        <a href="planning.html" class="action-btn secondary-action">Edit or Submit Another</a>
+        <a href="directory.html" class="action-btn primary-action">Browse More Routes</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo">Logo</a>
+        <p class="footer-meta">&copy; <span id="current-year">2026</span> Guatemala Trails and Volcanoes Guide | <a href="siteplan.html">Site Plan</a></p>
+      </div>
+
+      <div class="social-media">
+        <h2 class="social-heading">Social Media</h2>
+        <ul class="social-list">
+          <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a></li>
+          <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a></li>
+          <li><a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
