@@ -654,7 +654,8 @@ a {
 .logo-container span {
   padding-left: 0.5rem;
 }
-.directory-hero{
+.directory-hero,
+.planning-header{
   text-align: center;
   
 }
