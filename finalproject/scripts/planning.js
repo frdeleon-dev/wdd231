@@ -1,4 +1,3 @@
-// scripts/planning.js
 import { initNavigation } from './navigation.js';
 
 const gearContainer = document.querySelector('#gear-checklist-container');

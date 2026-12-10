@@ -1,4 +1,3 @@
-// scripts/directory.js
 import { initNavigation } from './navigation.js';
 import { fetchRoutes } from './routes-data.js';
 import { initModal, openRouteModal } from './modal.js';

@@ -85,25 +85,20 @@
 
     <section class="directory-results" aria-label="Routes listing">
       <div id="trails-directory-grid" class="directory-grid" aria-live="polite">
-        <!-- Dynamically populated with 15+ items via ES Module + fetch + template literals -->
       </div>
     </section>
   </main>
 
-  <!-- Modal Dialog for Route Details -->
   <dialog id="trail-modal" class="trail-modal" aria-labelledby="modal-title">
     <div class="modal-box">
       <div class="modal-header">
         <h2 id="modal-title">Trail Details</h2>
         <button type="button" id="close-modal" class="modal-close" aria-label="Close modal">&times;</button>
       </div>
-      <div id="modal-content" class="modal-content">
-        <!-- Dynamic details injected here -->
-      </div>
+      <div id="modal-content" class="modal-content"></div>
     </div>
   </dialog>
 
-  <!-- Footer: Logo (Left) + Social Media (Right on Desktop) -->
   <footer class="site-footer">
     <div class="footer-container">
       <div class="footer-brand">

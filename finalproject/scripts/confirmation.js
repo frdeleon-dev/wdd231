@@ -1,4 +1,3 @@
-// scripts/confirmation.js
 import { initNavigation } from './navigation.js';
 
 const detailsContainer = document.querySelector('#submitted-details');
@@ -28,15 +27,6 @@ function renderSubmittedData() {
     if (value && value.trim() !== '') {
       hasData = true;
 
-      /*
-      const dt = document.createElement('dt');
-      dt.textContent = label;
-
-      const dd = document.createElement('dd');
-      dd.textContent = value.trim();
-
-      detailsContainer.appendChild(dt);
-      detailsContainer.appendChild(dd);*/
       const itemRow = document.createElement('div');
 
       const dt = document.createElement('dt');

@@ -16,7 +16,7 @@
   <link rel="stylesheet" href="styles/large.css">
 
   <script type="module" src="scripts/main.js"></script>
-  <!--<script type="module" src="scripts/navigation.js"></script>-->
+  
   <meta property="og:title" content="Guatemala Trails & Volcanoes Guide | Highland Treks">
   <meta property="og:description" content="Explore Guatemala's volcanoes and mountain trails, check essential gear tips, and plan your next highland hike.">
   <meta property="og:image" content="https://frdeleon-dev.github.io/wdd231/finalproject/images/hero-guatemala-volcanoes.jpg">
@@ -55,7 +55,6 @@
   </header>
 
   <main id="main-content" class="home-main">
-    <!-- 1. Hero Section with image and call to action overlaid -->
     <section class="hero-section" aria-labelledby="hero-title">
       <img
         src="images/hero-guatemala-volcanoes.jpg"
@@ -70,8 +69,7 @@
         <a href="directory.html" class="action-btn hero-btn">Explore</a>
       </div>
     </section>
-
-    <!-- 2. Split Block: Feature Card/Summary (Left) + Trips List (Right on Desktop) -->
+    
     <section class="overview-trips-section" aria-label="Overview and Trips">
       <div class="overview-trips-grid">
         <article class="feature-highlight" id="feature-highlight">
@@ -95,25 +93,18 @@
 
         <aside class="trips-panel" aria-labelledby="trips-heading">
           <h2 id="trips-heading" class="trips-heading">Trips</h2>
-          <div id="trips-list" class="trips-list" aria-live="polite">
-            <!-- Populated dynamically via ES Module + JSON/API + template literals -->
-          </div>
+          <div id="trips-list" class="trips-list" aria-live="polite"></div>
         </aside>
       </div>
     </section>
-
-    <!-- 3. Popular Trails & Volcanoes (4 Cards Row on Desktop) -->
     <section class="popular-section" aria-labelledby="popular-heading">
       <div class="section-header">
         <h2 id="popular-heading" class="popular-title">Popular Trails &amp; Volcanoes</h2>
       </div>
 
-      <div id="popular-trails-grid" class="popular-grid" aria-live="polite">
-        <!-- 4 dynamic cards rendered via JavaScript array methods + template literals -->
-      </div>
+      <div id="popular-trails-grid" class="popular-grid" aria-live="polite"></div>
     </section>
 
-    <!-- 4. Plan Your Next Adventure Banner -->
     <section class="adventure-banner" aria-labelledby="adventure-heading">
       <div class="adventure-banner-inner">
         <img alt="Volcanoes and trail Logo" src="images/black-logo.png">
@@ -127,7 +118,6 @@
     </section>
   </main>
 
-  <!-- Modal Dialog for Route / Trip Details -->
   <dialog id="trail-modal" class="trail-modal" aria-labelledby="modal-title">
     <div class="modal-box">
       <div class="modal-header">
@@ -135,12 +125,10 @@
         <button type="button" id="close-modal" class="modal-close" aria-label="Close modal">&times;</button>
       </div>
       <div id="modal-content" class="modal-content">
-        <!-- Dynamic details injected here -->
       </div>
     </div>
   </dialog>
 
-  <!-- 5. Footer: Logo (Left) + Social Media (Right on Desktop) -->
   <footer class="site-footer">
     <div class="footer-container">
       <div class="footer-brand">

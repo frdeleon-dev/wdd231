@@ -1,4 +1,3 @@
-// scripts/home-sections.js
 export function renderTripsList(routes, container) {
   if (!container) {
     return;

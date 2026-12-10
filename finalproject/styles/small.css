@@ -1,13 +1,11 @@
-/* styles/base.css — Mobile-first styles (320px+) */
-
 :root {
-  --color-primary: #222621;      /* Volcanic Charcoal */
-  --color-secondary: #414E63;    /* Summit Slate Blue */
-  --color-accent-amber: #C47E1E; /* Autumn Amber */
-  --color-accent-ochre: #C69214; /* Ochre */
-  --color-nature: #5C6413;       /* Highland Olive Green */
-  --color-bg-page: #F7F5EF;      /* Warm Mist */
-  --color-bg-surface: #FFFFFF;   /* Crisp White */
+  --color-primary: #222621;      
+  --color-secondary: #414E63;    
+  --color-accent-amber: #C47E1E; 
+  --color-accent-ochre: #C69214; 
+  --color-nature: #5C6413;       
+  --color-bg-page: #F7F5EF;      
+  --color-bg-surface: #FFFFFF;   
   --color-border: #D6D1C4;
 
   --font-heading: "Montserrat", sans-serif;
@@ -23,11 +21,7 @@
 *::after {
   box-sizing: border-box;
 }
-/*
-html {
-  overflow-x: clip;
-}
-*/
+
 body {
   margin: 0;
   padding: 0;
@@ -56,7 +50,6 @@ a {
   color: var(--color-secondary);
 }
 
-/* Header & Mobile Navigation (#menu-b + .open) */
 .site-header {
   background-color: var(--color-primary);
   color: var(--color-bg-surface);
@@ -180,7 +173,6 @@ a {
   border-left-color: var(--color-accent-ochre);
 }
 
-/* Main & Buttons */
 .home-main,
 .directory-main,
 .planning-main,
@@ -237,7 +229,6 @@ a {
   background-color: var(--color-primary);
 }
 
-/* 1. Hero Section with Image + Call to Action Overlaid */
 .hero-section {
   position: relative;
   overflow: hidden;
@@ -281,7 +272,6 @@ a {
   color: var(--color-bg-page);
 }
 
-/* 2. Split Block (Feature Left + Trips Right on Larger Screens) */
 .overview-trips-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -324,14 +314,12 @@ a {
   gap: 1rem;
 }
 
-/* 3. Popular Trails & Volcanoes */
 .popular-title {
   padding-bottom: 0.4rem;
   border-bottom: 2px solid var(--color-nature);
   margin-bottom: 1rem;
 }
 
-/* 4. Plan Your Next Adventure Banner */
 .adventure-banner-inner {
   display: flex;
   flex-direction: row;
@@ -346,14 +334,7 @@ a {
   width: 6rem;
   flex-shrink: 0;
 }
-/*
-.adventure-badge {
-  width: 2.5rem;
-  height: 2.5rem;
-  border-radius: var(--radius-sm);
-  background-color: var(--color-nature);
-  border: 2px solid var(--color-accent-ochre);
-}*/
+
 .adventure-copy{
   flex: 0 1 auto;
 }
@@ -363,7 +344,7 @@ a {
   
 }
 
-/* Directory & Planning Controls */
+
 .filter-group {
   display: flex;
   flex-direction: column;
@@ -399,7 +380,6 @@ a {
   margin-bottom: 0.35rem;
 }
 
-/* Modal Dialog */
 .trail-modal {
   max-width: min(92vw, 540px);
   width: 100%;
@@ -442,7 +422,6 @@ a {
   padding: 1rem;
 }
 
-/* 5. Footer */
 .site-footer {
   background-color: var(--color-primary);
   color: var(--color-bg-surface);
@@ -492,7 +471,7 @@ a {
   flex-wrap: wrap;
   gap: 0.85rem;
 }
-/* Trip Planning Layout — Mobile-first (320px+) */
+
 .planning-main {
   display: flex;
   flex-direction: column;
@@ -540,7 +519,7 @@ a {
   border-left: 3px solid var(--color-nature);
   box-shadow: none;
 }
-/* Dedicated Directory Card Styling */
+
 .directory-card {
   display: flex;
   flex-direction: column;
@@ -587,7 +566,7 @@ a {
   color: var(--color-primary);
   font-weight: 700;
 }
-/* Dedicated Popular Card Styling (Matches .directory-card) */
+
 .popular-card {
   display: flex;
   flex-direction: column;
@@ -660,7 +639,6 @@ a {
   
 }
 
-/* Confirmation Details */
 .submitted-details {
   display: grid;
   grid-template-columns: 1fr;

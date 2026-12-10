@@ -1,4 +1,3 @@
-// scripts/routes-data.js
 const ROUTES_URL = 'data/routes.json';
 
 export async function fetchRoutes() {

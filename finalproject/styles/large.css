@@ -1,8 +1,5 @@
-/* styles/large.css — Desktop & tablet layout (768px+) */
-
 @media (min-width: 768px) {
 
-  /* Header & Horizontal Navigation */
   .menu-b {
     display: none;
   }
@@ -33,7 +30,6 @@
     border-bottom-color: var(--color-accent-ochre);
   }
 
-  /* Main Container Spacing */
   .home-main,
   .directory-main,
   .planning-main,
@@ -42,7 +38,6 @@
     gap: 2.25rem;
   }
 
-  /* 1. Hero Section with Image + Call to Action Overlaid */
   .hero-section {
     min-height: 360px;
   }
@@ -65,7 +60,6 @@
     font-size: 1.05rem;
   }
 
-  /* 2. Split Block (Feature Left + Trips Right) */
   .overview-trips-grid {
     grid-template-columns: 1.35fr 1fr;
     align-items: start;
@@ -77,7 +71,6 @@
     height: 100%;
   }
 
-  /* 3. Popular Trails & Volcanoes (4 Cards in a Row) */
   .popular-grid {
     grid-template-columns: repeat(4, 1fr);
     gap: 1.15rem;
@@ -87,7 +80,6 @@
     height: 100%;
   }
 
-  /* Directory & Planning Grids */
   .directory-grid {
     grid-template-columns: repeat(3, 1fr);
     gap: 1.25rem;
@@ -109,7 +101,6 @@
     width: auto;
   }
 
-  /* 4. Plan Your Next Adventure Banner */
   .adventure-banner-inner {
     flex-direction: row;
     flex-wrap: nowrap;
@@ -122,7 +113,6 @@
     flex: 0 1 auto;
   }
 
-  /* 5. Footer (Logo & Meta Left + Social Media Right) */
   .footer-container {
     flex-direction: row;
     align-items: flex-start;
@@ -139,7 +129,6 @@
     justify-content: flex-end;
   }
 
-  /* Trip Planning Asymmetric Layout (Form Left with More Weight, Gear Right) */
   .planning-layout {
     grid-template-columns: 1.65fr 1fr;
     gap: 1.75rem;
@@ -156,7 +145,7 @@
   .gear-list-stack {
     grid-template-columns: 1fr;
   }
-  /* Confirmation Summary Grid */
+  
   .submitted-details {
     grid-template-columns: repeat(2, 1fr);
     gap: 0.85rem;

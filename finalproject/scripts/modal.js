@@ -11,8 +11,7 @@ export function initModal() {
   closeButton.addEventListener('click', () => {
     modal.close();
   });
-
-  // Cierra el modal si se hace clic fuera del contenido
+  
   modal.addEventListener('click', (event) => {
     if (event.target === modal) {
       modal.close();

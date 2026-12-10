@@ -1,4 +1,3 @@
-// scripts/main.js
 import { initNavigation } from './navigation.js';
 import { initFooter } from './footer.js';
 import { fetchRoutes } from './routes-data.js';

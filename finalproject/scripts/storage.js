@@ -1,4 +1,3 @@
-// scripts/storage.js
 const LAST_ROUTE_KEY = 'lastViewedRoute';
 const VIEW_COUNT_KEY = 'viewedRoutesCount';
 
