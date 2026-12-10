@@ -84,6 +84,9 @@
     grid-template-columns: repeat(3, 1fr);
     gap: 1.25rem;
   }
+  .directory-grid{
+    min-height: 28rem;
+  }
 
   .gear-grid {
     grid-template-columns: repeat(2, 1fr);

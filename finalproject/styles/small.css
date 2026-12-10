@@ -313,6 +313,9 @@ a {
   grid-template-columns: 1fr;
   gap: 1rem;
 }
+.directory-grid{
+  min-height: 48rem;
+}
 
 .popular-title {
   padding-bottom: 0.4rem;
@@ -538,6 +541,7 @@ a {
   border-color: var(--color-secondary);
   box-shadow: 0 6px 16px rgba(34, 38, 33, 0.1);
   transform: translateY(-2px);
+  min-height: 10px;
 }
 
 .directory-card img {

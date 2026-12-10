@@ -56,6 +56,7 @@
 
   <main id="main-content" class="home-main">
     <section class="hero-section" aria-labelledby="hero-title">
+      <!--
       <img
         src="images/hero-guatemala-volcanoes.jpg"
         alt="Volcanic peaks and highland hiking trail in Guatemala at sunrise"
@@ -63,6 +64,17 @@
         width="1200"
         height="675"
       >
+      -->
+
+      <picture>
+        <source media="(min-width: 1024px)" srcset="images/hero-guatemala-volcanoes-large.webp">
+        <source media="(min-width: 768px)" srcset="images/hero-guatemala-volcanoes-medium.webp">
+        <img src="images/hero-guatemala-volcanoes-small.webp"
+          alt="Volcanic peaks and highland hiking trail in Guatemala at sunrise" class="hero-image" width="1200" height="675"
+          fetchpriority="high">
+      </picture>
+
+
       <div class="hero-overlay">
         <h1 id="hero-title">Explore Guatemala's Volcanoes and Trails</h1>
         <p class="hero-subtitle">Guided trail overviews, elevation insights, and trip planning across Guatemala.</p>
@@ -75,7 +87,7 @@
         <article class="feature-highlight" id="feature-highlight">
           <div class="feature-media">
             <img
-              src="images/hero-volcano.jpg"
+              src="images/hero-volcano.webp"
               alt="Guatemalan volcano landscape and highland trail"
               width="600"
               height="360"
